@@ -1,0 +1,6 @@
+{
+  "name": "Royal Spice",
+  "description": "Exquisite fine-dining restaurant offering premium culinary art, live table reservations, and gourmet menus with a luxury dark, gold, and red aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

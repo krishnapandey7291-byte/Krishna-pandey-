@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  /* Brand luxury gold colors */
+  --color-gold-50: #faf7f0;
+  --color-gold-100: #f2ebd9;
+  --color-gold-200: #e3d2ad;
+  --color-gold-300: #cca56c;
+  --color-gold-400: #be8e4c;
+  --color-gold-500: #ab7537;
+  --color-gold-600: #8f582b;
+  --color-gold-700: #6f3f22;
+  --color-gold-800: #55301e;
+  --color-gold-900: #42251a;
+  --color-gold-950: #21110c;
+
+  /* Brand velvet dark reds */
+  --color-velvet-50: #fef2f2;
+  --color-velvet-100: #fee2e2;
+  --color-velvet-200: #fecaca;
+  --color-velvet-300: #fca5a5;
+  --color-velvet-400: #ef4444;
+  --color-velvet-500: #9a1c1c; /* Crimson velvet */
+  --color-velvet-600: #7f1d1d;
+  --color-velvet-700: #5f1414;
+  --color-velvet-800: #450a0a; /* Deep luxury wine */
+  --color-velvet-900: #2d0505;
+  --color-velvet-950: #180202;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #ab7537;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #be8e4c;
+}
+
+/* Custom Premium classes */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f2ebd9 0%, #cca56c 50%, #ab7537 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-gradient-bright {
+  background: linear-gradient(135deg, #ffffff 0%, #cca56c 60%, #e3d2ad 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #cca56c 0%, #ab7537 50%, #8f582b 100%);
+}
+
+.border-gold-glow {
+  box-shadow: 0 0 15px rgba(204, 165, 108, 0.15);
+  border: 1px solid rgba(204, 165, 108, 0.25);
+}
+
+.border-gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(204, 165, 108, 0.3);
+  border-color: rgba(204, 165, 108, 0.6);
+  transition: all 0.4s ease;
+}
+
+.bg-radial-luxury {
+  background: radial-gradient(circle at center, #180202 0%, #080101 60%, #000000 100%);
+}
+
+.bg-dark-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, rgba(13,13,13,0.95) 100%);
+}
+
+/* Base custom resets */
+html {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
